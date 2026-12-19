@@ -6,7 +6,7 @@ This companion contains the experiment launchers available for the project, the 
 
 ## Start here
 
-Extract the ZIP and run these commands from the folder containing this file. Python 3.10 or later supports the checker. It works without a GPU or a network connection.
+Run the commands from the repository root. Python 3.10 or later supports the checker. It works without a GPU or a network connection.
 
 ```bash
 python3 -B verify.py
@@ -33,17 +33,33 @@ python3 -B verify.py --papers /path/to/report-folder
 | tables/index.csv | Locate each table by number, caption and page in the extended study. Read any accompanying note before comparing rows. |
 | tables/Table_*.csv | Exact text of the manuscript cells, including rounded values, units and denominators. Import as UTF-8 text to preserve fractions, times and leading zeros. Tables 4b and C4 give the plotted series in Figures 1 and 2. |
 | diagnostics/index.csv | Index of 17 additional data files, including development settings, identity joins and cumulative switches. Section numbers follow the extended study. |
-| reported/ | The 44-clip role test and second-broadcast aggregates transcribed from terminal output. The adjacent README explains the optional comparison with original VM tables. T4_pilot.csv contains selected fields from the initial 250-frame feasibility test. |
+| reported/ | The 44-clip role test and second-broadcast aggregates transcribed from terminal output. Use the comparison command below to check the original VM tables. T4_pilot.csv contains selected fields from the initial 250-frame feasibility test. |
 | controls/identity/ | Pilot and follow-up trials of immediate and confirmed ID exchanges. Truth is defined before measurement errors are introduced. Only the follow-up supplies Table D1. |
 | controls/formation/ | Original role assignment, paired placement, a scene generator and expected results for eight known scenarios. Table D2 uses 16 trials per scenario. |
 | src/ | Ten original VM scripts, a pitch comparison utility and the documented clock stub. Later code is embedded in shell scripts or assembled from prior runs. |
 | scripts/ | 55 Bash launchers. Individual files can generate Python modules, modify intermediate files, fetch assets or start GPU jobs. Read them before use. |
 | script_index.csv | Map each script to its section in the extended study. Fifty entries have an identified project path. Empty cells indicate that an output directory could not be confirmed. The literal names column lists selected run identifiers embedded in the script, including dependencies. File dates identify the archived scripts, not measured runtimes. |
-| audit.md | P1-a objectives, open questions and interpretation of the reported results. |
+| historical/ | Earlier selectors, scorers and development attempts. Use the experiment guide for the evaluated versions. |
 
-## Recovering the VM experiments
+## Local video baseline
 
-See the [recovered Python index](experiments/) and [source restoration steps](docs/RECOVERY.md). The environment snapshot records packages found on the VM. It does not cover every experiment.
+After [installation](README.md#installation), add `--simulate-live --input-fps 25` to the example command to pace the video. The pilot compares ByteTrack and BoT-SORT using person detections. It writes MOT predictions, `baseline_comparison.csv` and `baseline_metrics.json`. These measure image tracking and timing. Pitch mapping and benchmark accuracy require the separate experiments below.
+
+## Recreate the experiment layout
+
+The [source map](docs/source-map.csv) links the [Python files by run](docs/EXPERIMENTS.md#python-files-by-run) to their original locations. To recreate shared modules for local imports, choose a new directory outside this repository.
+
+```bash
+python3 -B tools/restore_sources.py ../p1a-restored
+```
+
+The tool verifies the source digests and writes 297 paths. It downloads nothing and does not execute the scripts. Use the [environment snapshot](docs/vm-environment.txt) as a record of the main VM only. External dependencies, model files, settings and prior outputs must be supplied separately.
+
+- The original SNMOT-165 pilots use `src/baseline.py` and `src/experiment_B.py` through `src/experiment_E.py`. Create the corresponding output folder under `results/experiment_A` through `results/experiment_E` before running. C and E skip even frames.
+- The [batch selector](src/batch_tracking.py) allows multiple clips per game. The [earlier selector](historical/pre_vm/batch_tracking.py) required five games.
+- The [early scorer](src/score_tracking.py) includes the label `other`. The [earlier copy](historical/pre_vm/score_tracking.py) excludes it. For the paper’s final image scores, use the [frozen evaluator](experiments/frozen_mot_8dezkhqe/run.py), which keeps players, goalkeepers and referees.
+
+## GPU experiments
 
 The launchers assume the original Linux project layout under ~/soccer_tracking. They are an archive of the work. A clean installation also needs the research datasets and permissions, the model weights and repositories, the project environment, earlier artifacts and compatible paths. Some launchers write a randomly named result directory and later scripts reference that exact directory. Use the script index to locate files. Its dates do not specify an execution order.
 
@@ -56,6 +72,12 @@ The launchers assume the original Linux project layout under ~/soccer_tracking. 
 ```bash
 python3 -B reported/check.py "$HOME/soccer_tracking/results/p1a_pair_transfer_1f3DNCF1"
 ```
+
+## Reading the supporting CSVs
+
+Run `python3 reported/check.py` to check arithmetic on the transcribed aggregates. The 44-clip validation study excluded the 11 development clips. Columns ending in 1 or 10 count seconds with at least ten timely emissions, each containing at least that many positioned players or keepers (`pg`) or assigned slots (`base`, `pair`). Both methods shared positions, teams and timing. Slot availability does not establish tactical accuracy.
+
+The second broadcast used 600 seconds of Crystal Palace–Arsenal. The controlled pass inserted six seconds of repeated play and a four-second slate each minute. Insert counts refer to frames. Conditional repeat coverage uses the 646 frames with positions on their original showing. The test had no natural replay or player annotations.
 
 ## Clock and timing
 
