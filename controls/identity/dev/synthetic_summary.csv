@@ -1,0 +1,7 @@
+noise_m,exchange,scenes,acted_scenes,events,base_changes,repair_changes,base_identity_pct,repair_identity_pct,better,worse,no_changes,confirmed,confirmed_changes,confirmed_identity_pct,confirmed_better,confirmed_worse
+0.1,0,64,0,0,0,0,100.0,100.0,0,0,64,0,0,100.0,0,0
+0.1,1,64,43,43,128,42,90.24,96.806,43,0,43,41,210,96.365,41,0
+0.1,2,64,43,43,256,170,99.778,93.406,0,43,0,0,256,99.778,0,0
+0.35,0,64,0,0,0,0,100.0,100.0,0,0,64,0,0,100.0,0,0
+0.35,1,64,8,8,128,112,90.24,91.451,8,0,8,2,132,90.542,2,0
+0.35,2,64,10,10,256,236,99.778,98.302,0,10,0,0,256,99.778,0,0

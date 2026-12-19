@@ -1,0 +1,6 @@
+Configuration,Mean p95 (ms),Late,Switches,Precision,Recall
+YOLO11s + ByteTrack,221.86,0,501,93.54%,81.99%
+YOLO11s + BoT-SORT,"11,406","3,127",396,93.17%,84.30%
+YOLO11m run,"16,659","3,353","8,471",92.87%,63.60%
+Darkmyter + ByteTrack,65.50,0,908,91.88%,88.13%
+Eagle boxes,"54,527","3,608",180,97.66%,85.63%

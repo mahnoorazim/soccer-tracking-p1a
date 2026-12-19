@@ -1,0 +1,3 @@
+tracker,model,resolution,imgsz,gpu,frames,processing_fps,processing_p50_ms,processing_p95_ms,simulated_stream_p95_lag_ms,simulated_stream_final_lag_ms,wall_fps_including_video_write,peak_cuda_allocated_mb,tracked_boxes_total,unique_track_ids_not_accuracy,source_fps
+bytetrack,yolo11n.pt,1920x1080,640,Tesla T4,250,33.54,24.08,42.33,641.95,28.83,16.0,66.2,4053,119,25.0
+botsort,yolo11n.pt,1920x1080,640,Tesla T4,250,20.6,42.82,71.7,2124.05,2178.06,12.03,76.1,4186,84,25.0

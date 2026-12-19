@@ -1,0 +1,6 @@
+Adapter,HOTA,IDF1,Switches,PG count¹
+Original,49.980,54.375,896,739
+Direct,49.984,54.393,778,719
+Low internally,49.886,54.258,794,726
+Low emitted,49.840,54.105,769,713
+No score fusion,48.511,51.667,"1,003",933

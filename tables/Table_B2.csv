@@ -1,0 +1,8 @@
+Input outcome,GSR test,Later broadcast
+Rejected by gate,57,17
+No detections,141,55
+Filtered detections,770,316
+No pitch map,"1,059",93
+"Skipped, late or no coordinates after map",0,0
+Usable input,98,44
+Total input frames,"2,125",525

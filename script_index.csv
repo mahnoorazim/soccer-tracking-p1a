@@ -1,0 +1,56 @@
+script,related_section,reported_path_from_project_root,literal_run_names_in_source,date_added_utc
+P1a_fast_run.sh,5.4,results/combined_pilot/fast_D_nkgdy4a9,,2026-12-13
+P1a_intermediate.sh,5.4,,,2026-12-13
+P1a_tracker_comparison.sh,5.1,results/tracker_pair_cQNGNMyA,,2026-12-13
+P1a_download.sh,3.1,resources/p1a_dec13,,2026-12-13
+P1a_yolo11m.sh,5.1,,tracker_pair_cQNGNMyA,2026-12-13
+P1a_darkmyter.sh,5.1,,tracker_pair_cQNGNMyA,2026-12-14
+P1a_eagle.sh,5.1,results/eagle_LmsvXPA1,,2026-12-14
+P1a_tracklab.sh,5.7,results/tracklab_gsr_8kfyvshr,,2026-12-14
+P1a_tracklab_retry.sh,5.7,results/p1a_gsr5_8kfyvshr,p1a_gsr5_8kfyvshr | tracklab_gsr_8kfyvshr,2026-12-14
+P1a_tracklab_diagnosis.sh,5.7,results/p1a_gsr5_8kfyvshr/diagnosis_g84y11tw,p1a_gsr5_8kfyvshr | tracklab_gsr_8kfyvshr,2026-12-14
+P1a_broadcast_pair.sh,5.8,results/broadcast_pair_Lii2CbZZ,,2026-12-14
+P1a_broadcast_gate.sh,5.8,results/broadcast_gate_a0NYrBzM,,2026-12-14
+P1a_replay_cues.sh,5.8,results/replay_cues_r1P8ftIM,broadcast_gate_a0NYrBzM,2026-12-14
+P1a_paced_logo.sh,5.8,results/logo_paced_Y4oTFBoq,broadcast_gate_a0NYrBzM | replay_cues_r1P8ftIM,2026-12-14
+P1a_delay_check.sh,5.8,,logo_paced_Y4oTFBoq,2026-12-14
+P1a_schedule.sh,5.4,results/schedule_au6DrV3A,logo_paced_Y4oTFBoq | replay_cues_r1P8ftIM,2026-12-14
+P1a_auto_pitch.sh,5.5,results/auto_pitch_89RN2fwQ,tracklab_gsr_8kfyvshr,2026-12-14
+P1a_hybrid_pitch.sh,5.5,results/hybrid_pitch_f7vNgUrs,tracklab_gsr_8kfyvshr,2026-12-14
+P1a_pitch_core.sh,5.5,results/pitch_core_BcNYO0UV,hybrid_pitch_f7vNgUrs | logo_paced_Y4oTFBoq | tracklab_gsr_8kfyvshr,2026-12-14
+P1a_team.sh,5.7,results/team_pilot_pjm3d9xm,pitch_core_BcNYO0UV,2026-12-14
+P1a_roles.sh,5.9,results/roles_n7HAPrqO,team_pilot_pjm3d9xm,2026-12-14
+P1a_integrated.sh,4,results/integrated_bavJ36QX,pitch_core_BcNYO0UV | replay_cues_r1P8ftIM | roles_n7HAPrqO | team_pilot_pjm3d9xm,2026-12-14
+P1a_heldout.sh,"3.1, 5.2",,integrated_bavJ36QX | p1a_gsr5_8kfyvshr,2026-12-14
+P1a_dev_tradeoff.sh,5.4,results/dev_tradeoff_0vU8ZQyO,integrated_bavJ36QX,2026-12-14
+P1a_identity_dev.sh,5.6,results/id_dev_VIfEG4Oz,dev_tradeoff_0vU8ZQyO,2026-12-14
+P1a_reid_dev.sh,5.4,results/reid_dev_7uHecpX3,dev_tradeoff_0vU8ZQyO | id_dev_VIfEG4Oz | tracklab_gsr_8kfyvshr,2026-12-15
+P1a_live_motion.sh,4,results/live_motion_L9PTKuWX,dev_tradeoff_0vU8ZQyO | id_dev_VIfEG4Oz | integrated_bavJ36QX | replay_cues_r1P8ftIM,2026-12-15
+P1a_team_roles_dev.sh,5.9,results/team_roles_dev_5OKuRmLy,live_motion_L9PTKuWX,2026-12-15
+P1a_results_audit.sh,D.3,results/p1a_audit_XFFHeu0d,live_motion_L9PTKuWX | team_roles_dev_5OKuRmLy,2026-12-15
+P1a_ball_dev.sh,5.12,results/ball_dev_f3b3dqs8,,2026-12-15
+P1a_kit_dev.sh,5.7,results/kit_dev_NvYkExb7,live_motion_L9PTKuWX | team_roles_dev_5OKuRmLy,2026-12-15
+P1a_pitch_diagnosis.sh,5.5,results/pitch_diag_3li71kAo,live_motion_L9PTKuWX | team_roles_dev_5OKuRmLy | tracklab_gsr_8kfyvshr,2026-12-15
+P1a_filter_dev.sh,5.8,results/filter_dev_vt8o1WnW,live_motion_L9PTKuWX | replay_cues_r1P8ftIM,2026-12-15
+P1a_loose4_live.sh,5.8,results/loose4_live_yrZpLqKb,filter_dev_vt8o1WnW | live_motion_L9PTKuWX | replay_cues_r1P8ftIM,2026-12-15
+P1a_frozen_gsr.sh,5.2–5.7,results/frozen_gsr_V8T97i35,loose4_live_yrZpLqKb | p1a_gsr5_8kfyvshr,2026-12-15
+P1a_frozen_tracking_v2.sh,"5.2, 5.3",results/frozen_mot_8dezkhqe,frozen_gsr_V8T97i35,2026-12-15
+P1a_frozen_broadcast.sh,"5.2, 5.8",results/frozen_broadcast_oDmqXqs8,frozen_gsr_V8T97i35 | frozen_mot_8dezkhqe | replay_cues_r1P8ftIM,2026-12-15
+P1a_soccertrack_half.sh,5.11,results/panorama_mXj1R3Rk,frozen_gsr_V8T97i35,2026-12-16
+P1a_m7_audit.sh,5.11,results/panorama_audit_bnS4G8l7,panorama_mXj1R3Rk,2026-12-16
+P1a_m7_sensitivity_cost.sh,"5.11, 6.2",results/m7_sensitivity_REZMKZ62,frozen_broadcast_oDmqXqs8 | panorama_mXj1R3Rk,2026-12-16
+P1a_collect_evidence.sh,D.3,results/p1a_evidence_s9pmqr9n,auto_pitch_89RN2fwQ | ball_dev_f3b3dqs8 | broadcast_gate_a0NYrBzM | broadcast_pair_Lii2CbZZ | dev_tradeoff_0vU8ZQyO | eagle_LmsvXPA1 | filter_dev_vt8o1WnW | frozen_broadcast_oDmqXqs8 | frozen_gsr_V8T97i35 | frozen_mot_8dezkhqe | hybrid_pitch_f7vNgUrs | id_dev_VIfEG4Oz | integrated_bavJ36QX | kit_dev_NvYkExb7 | live_motion_L9PTKuWX | logo_paced_Y4oTFBoq | loose4_live_yrZpLqKb | p1a_audit_XFFHeu0d | p1a_gsr5_8kfyvshr | panorama_audit_bnS4G8l7 | panorama_mXj1R3Rk | pitch_core_BcNYO0UV | reid_dev_7uHecpX3 | replay_cues_r1P8ftIM | roles_n7HAPrqO | schedule_au6DrV3A | team_pilot_pjm3d9xm | team_roles_dev_5OKuRmLy | tracker_pair_cQNGNMyA | tracklab_gsr_8kfyvshr,2026-12-16
+P1a_exit_test.sh,B,results/p1a_exit_qFeAm3aK,frozen_broadcast_oDmqXqs8 | frozen_gsr_V8T97i35 | loose4_live_yrZpLqKb | replay_cues_r1P8ftIM,2026-12-16
+P1a_ID_switch_audit.sh,C,results/id_switch_audit_oLGIahb6,frozen_mot_8dezkhqe | tracklab_gsr_8kfyvshr,2026-12-16
+P1a_association.sh,5.1,results/p1a_assoc_MbNXtirF,frozen_mot_8dezkhqe | tracklab_gsr_8kfyvshr,2026-12-16
+P1a_player_continuity.sh,5.6,results/player_continuity_eqZDeGd2,frozen_mot_8dezkhqe | p1a_assoc_MbNXtirF | tracklab_gsr_8kfyvshr,2026-12-16
+P1a_pitch_continuity.sh,5.6,results/pitch_continuity_8eHyLJBS,frozen_gsr_V8T97i35 | p1a_exit_qFeAm3aK | player_continuity_eqZDeGd2,2026-12-16
+P1a_live_continuity.sh,5.6,results/live_continuity_rdd83wmw,frozen_gsr_V8T97i35 | pitch_continuity_8eHyLJBS | player_continuity_eqZDeGd2,2026-12-16
+P1a_ID_followup.sh,5.6,results/id_followup_3nVn4DXJ,frozen_gsr_V8T97i35 | frozen_mot_8dezkhqe | live_continuity_rdd83wmw | tracklab_gsr_8kfyvshr,2026-12-16
+P1a_section9.sh,"3.2, 5.3, D.1",results/section9_ggSGevNW,frozen_broadcast_oDmqXqs8 | frozen_gsr_V8T97i35 | frozen_mot_8dezkhqe | p1a_exit_qFeAm3aK,2026-12-17
+P1a_gap_check.sh,"B, D.1",results/p1a_gaps_B9ZZcy2E,frozen_gsr_V8T97i35 | p1a_exit_qFeAm3aK | section9_ggSGevNW,2026-12-17
+P1a_map_recovery.sh,B,results/p1a_map_WOFAwLw1,loose4_live_yrZpLqKb | p1a_gaps_B9ZZcy2E,2026-12-17
+P1a_map_audit.sh,B,results/p1a_drift_oTTzHj,p1a_map_WOFAwLw1,2026-12-18
+P1a_role_check.sh,5.9,results/p1a_roles_OvQpsU0i,p1a_map_WOFAwLw1,2026-12-18
+P1a_orientation.sh,5.9,results/p1a_orientation_ctCWcHES,p1a_map_WOFAwLw1,2026-12-18
+P1a_pair_transfer.sh,"5.9, 5.10",results/p1a_pair_transfer_1f3DNCF1,frozen_broadcast_oDmqXqs8 | frozen_gsr_V8T97i35 | live_continuity_rdd83wmw | p1a_orientation_ctCWcHES | replay_cues_r1P8ftIM,2026-12-18

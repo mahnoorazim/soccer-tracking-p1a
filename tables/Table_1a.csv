@@ -1,0 +1,6 @@
+Source,Sample,Purpose
+SoccerNet-Tracking [3],5 training and 49 test clips,Image boxes and track identities.
+SoccerNet-GSR [4],"Development, validation and 49 test clips","Pitch positions, identities and player attributes."
+Chelsea–Burnley [16],"First 45 minutes, 21 February 2015",Continuous timing and camera views. No player labels.
+Crystal Palace–Arsenal [16],"First 10 minutes, 21 February 2015",Replay transfer and scheduled inserts. No natural replay labels used.
+"SoccerTrack v2 [6, 20]","M7, first half, 67,625 frames",Supplementary long-term test on a fixed panoramic camera.

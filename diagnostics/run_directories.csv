@@ -1,0 +1,16 @@
+Analysis,Run folder
+GSR deadlines and team results,frozen_gsr_V8T97i35
+Image tracking and switches,frozen_mot_8dezkhqe
+Broadcast timing and views,frozen_broadcast_oDmqXqs8
+Panoramic half,panorama_mXj1R3Rk
+Alignment and sensitivity,panorama_audit_bnS4G8l7 and m7_sensitivity_REZMKZ62
+TrackLab validation,p1a_gsr5_8kfyvshr
+Development comparisons,"tracker_pair_cQNGNMyA, eagle_LmsvXPA1 and dev_tradeoff_0vU8ZQyO"
+Association and output filter,"id_dev_VIfEG4Oz, reid_dev_7uHecpX3 and loose4_live_yrZpLqKb"
+Ball and team analysis,ball_dev_f3b3dqs8 and team_roles_dev_5OKuRmLy
+Update recovery,p1a_exit_qFeAm3aK
+Switch audit and adapter,id_switch_audit_oLGIahb6 and p1a_assoc_MbNXtirF
+Image continuity,player_continuity_eqZDeGd2
+Pitch continuity,pitch_continuity_8eHyLJBS
+Paired validation,live_continuity_rdd83wmw
+Retrospective scoring,id_followup_3nVn4DXJ

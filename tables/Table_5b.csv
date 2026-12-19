@@ -1,0 +1,4 @@
+Configuration,Output Hz,≥10 updates,p95 (ms),Pitch F1,Pitch IDF1
+Original,7.40,0 / 30,"67,509.0",41.12,25.45
+"Fast, stride 2",12.49,30 / 30,158.3,27.61,16.91
+"720 × 405, stride 2",12.49,29 / 30,269.2,31.81,18.33

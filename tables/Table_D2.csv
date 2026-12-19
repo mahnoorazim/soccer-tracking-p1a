@@ -1,0 +1,5 @@
+Scene,Baseline,Paired,Scene,Baseline,Paired
+Separated teams,100.00,100.00,Missing players,53.30,61.38
+Midfield,99.99,99.99,Teams swapped,0.00,0.00
+Upfield,75.48,90.89,Four wrong labels,43.81,54.21
+Cropped view,58.77,88.77,Inverted play,50.02,76.10

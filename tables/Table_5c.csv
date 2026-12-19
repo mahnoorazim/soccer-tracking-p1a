@@ -1,0 +1,4 @@
+Schedule,Skips,p95 ms,Max ms,≥10 updates
+Every frame,0,785.56,"1,007.86",238 / 239
+Adaptive,321,79.43,129.79,238 / 239
+Stride two,"3,288",52.37,106.53,223 / 239

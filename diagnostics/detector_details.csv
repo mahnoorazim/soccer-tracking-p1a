@@ -1,0 +1,6 @@
+Configuration,Precision %,Recall %,Switches,p95 ms¹,Max ms
+"YOLO11s, ByteTrack",93.54,81.99,501,221.86,479.45
+"YOLO11s, BoT-SORT",93.17,84.30,396,"11,406","14,555"
+YOLO11m run,92.87,63.60,"8,471","16,659","17,713"
+"Darkmyter, ByteTrack",91.88,88.13,908,65.50,151.49
+Eagle boxes,97.66,85.63,180,"54,527","62,216"

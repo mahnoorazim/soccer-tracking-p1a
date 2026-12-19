@@ -1,0 +1,6 @@
+Component,Setting
+Detection,Darkmyter at size 640 with ByteTrack. The optimised loop (opt120) permits a detector skip at 120 ms of queue delay and disallows consecutive skips.
+View filter,"Loose4 retains detections with at least four people, 30% grass coverage and median box height no greater than 25% of image height."
+Pitch map,Request a keypoint fit at ten-frame intervals when the worker is free. Use optical flow between fits. Reject maps older than 50 frames.
+Identity,Motion12 links short discontinuities of up to 12 frames using motion. Keep the original tracker ID alongside the linked pitch ID.
+Team and role,Use shirt-color history and a stable 4-4-2 template inspired by [7]. Tactical labels were unavailable.

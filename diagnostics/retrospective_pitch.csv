@@ -1,0 +1,8 @@
+Measure,Motion12,Combo,Change
+PG F1,81.696,81.696,0.000
+PG IDF1,53.969,55.074,+1.105
+All-person F1,82.776,82.776,0.000
+All-person IDF1,53.872,55.404,+1.532
+PG same ID at 10 s,46.576%,48.599%,+2.023 points
+Pitch-only GS-HOTA,54.281,55.114,+0.833
+Full GS-HOTA,16.693,16.837,+0.144

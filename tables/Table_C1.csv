@@ -1,0 +1,6 @@
+Step,Transitions,Switches,Per 100 links,Share of switches
+Adjacent,"444,443","3,775",0.849,50.48%
+2–12 frames,"13,709","2,477",18.068,33.12%
+13–25 frames,506,375,74.111,5.02%
+26+ frames,867,851,98.155,11.38%
+Total,"459,525","7,478",1.627,100.00%

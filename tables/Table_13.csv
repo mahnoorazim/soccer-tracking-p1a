@@ -1,0 +1,6 @@
+Detector and rule,Size,Precision,Recall,F1,Max gap
+"YOLO11s, top25",640,55.88%,6.71%,11.99,22.28 s
+"YOLO11s, top25",960,45.58%,16.09%,23.78,21.44 s
+"YOLO11s, motion",960,36.23%,18.41%,24.41,19.44 s
+"YOLO11s, coast3",960,33.30%,19.82%,24.85,19.44 s
+"Darkmyter, coast3",960,21.75%,15.40%,18.03,20.24 s

@@ -1,0 +1,9 @@
+Set,Sequence numbers or games,Analysis
+Train-5,"SNMOT-071, 112, 076, 105, 067",Tracker comparisons and ball detection.
+Dev-4,"SNGS-060, 023, 041, 079","Calibration, scheduling and team assignment."
+TrackLab-5,"SNGS-021, 039, 078, 022, 040",Paired online and offline comparison.
+Recovery-6,"SNGS-024, 025, 042, 043, 080, 081",Recovery after missing observations.
+Explore-11,TrackLab-5 plus Recovery-6,Exploratory identity and slot rules.
+Paired-44,"Other validation clips from games 2, 3 and 5 (13, 16 and 15 clips)",Paired identity and formation tests.
+Test-49,"Games 7, 8 and 11 (16, 19 and 14 clips)",Primary evaluation with fixed settings.
+Test-44,"Test-49 excluding SNMOT-129, 131, 144, 148 and 195",Sensitivity to prior use of five clips for baseline D.

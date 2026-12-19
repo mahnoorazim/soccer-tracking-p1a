@@ -1,0 +1,4 @@
+Output,HOTA,IDF1,Switches,Precision,Recall
+"All boxes, raw IDs",50.06,56.26,"7,478",91.49%,87.06%
+"Positioned, raw IDs",48.62,55.33,"7,213",91.46%,83.78%
+"Positioned, linked IDs",48.91,56.00,"6,368",91.46%,83.78%

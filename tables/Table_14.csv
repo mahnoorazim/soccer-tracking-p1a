@@ -1,0 +1,14 @@
+Objective,Finding,Evidence and limitation
+25 fps on one GPU,Met on paced input,"One RTX 4070 Ti SUPER processed 67,500 frames in 45 minutes at 25.0 fps. Live capture was outside the test."
+Two-second deadline,Met locally,Chelsea–Burnley p95 was 69.69 ms. No primary record was late. The largest primary delay was 226.52 ms. Network delivery was unmeasured.
+Ten useful updates per second,Partial,"One positioned person sufficed in 1,385/1,470 GSR seconds and 1,104/1,125 later live centre seconds. On Paired-44, ten PG with slots reached 71.52% after the follow-up."
+Quality by deadline,Measured at fixed settings,Figure 1 covers five deadlines. Table 5 varies processing choices on development inputs. The settings were not all crossed on one clip set.
+Baseline comparison,Partial,Five paced systems and offline TrackLab were evaluated. The latter took 24.7 times the clip duration. The original private tactical recordings were unavailable.
+Causal operation,Conditional,"The first match supplied its own graphic from minutes 4–7, including for earlier frames. The second used a previously fitted graphic."
+Replays and cutaways,Partial,"Zero PG positions on the 4,953 labelled replay frames. On the second match, 614/1,500 controlled repeat frames leaked. Live side views also suffered losses."
+Teams and formation slots,Partial,Team accuracy was 72.21% on assigned matches and 62.01% of eligible references. Tactical correctness remains unverified.
+Long-term identity,Partial,The fixed-camera half exposed fragmentation. We lacked an annotated broadcast half and eligible re-entry events.
+Ball tracking,Assessed,Best development F1 was 24.85. Ball dynamics require separate treatment.
+Cost per match,Projected,About 1.50 machine-hours per 90 minutes at the measured pace. No verified hourly price was available.
+Independent reference,Limited to controls,The benchmarks use annotations from the input footage. Only the simulations and scheduled inserts provide separately specified truth for particular tests.
+Clock interface,Stub supplied,A frame index and wall time accompany each record. S0.1 remains separate work.

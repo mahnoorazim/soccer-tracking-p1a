@@ -1,0 +1,6 @@
+Study,How the reference was produced,What the result supports
+Tracking and ball [3],Annotators marked boxes on the video and interpolated between key frames.,Image benchmark agreement. The labels are external to our predictor but share its video.
+GSR [4],Camera parameters from annotated field markings project annotated box feet onto a pitch plane.,Benchmark agreement in metres. Annotated-foot and supplied-map trials are sensitivity checks only.
+Chelsea–Burnley [16],The provider labelled camera views and replays. The replay cue came from minutes 4–7 of the same half.,Same-match output coverage. No player truth or unseen-match claim. The initial minutes used a precomputed cue.
+"SoccerTrack v2 [6, 20]",Commercial trajectories and IDs synchronised to panoramic video and visually reviewed.,Supplementary tracker behaviour. Independent sensor provenance and box conventions remain unverified.
+Controlled crossings,We generated the trajectories and identities before adding measurement errors and ID exchanges.,A test of the association code with known identity. The simulation cannot validate match performance.

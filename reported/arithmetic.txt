@@ -1,0 +1,12 @@
+Game 2   All seconds 30.77% to 53.85%   Net +90 s   Conditional 38.10% to 66.67%
+Game 3   All seconds 56.88% to 74.58%   Net +85 s   Conditional 61.76% to 81.00%
+Game 5   All seconds 76.00% to 83.56%   Net +34 s   Conditional 82.61% to 90.82%
+Game all   All seconds 55.68% to 71.52%   Net +209 s   Conditional 62.77% to 80.61%
+Net coverage change +15.83 percentage points
+Extra outfield observations 53,523
+Change in slot changes per 100 links +0.096
+repeat frames emitting a position 40.93%
+slate frames emitting a position 0.00%
+Emission on repeats with an earlier position 94.74%
+Aggregate arithmetic passed.
+No original VM tables supplied. Only transcribed numbers were checked.

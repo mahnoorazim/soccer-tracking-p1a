@@ -1,0 +1,7 @@
+Measure,Original,Recovery
+Timely position frames,"4,269","4,271"
+Seconds with ≥10 position updates,173 / 180,173 / 180
+Seconds with ≥10 team and slot updates,172 / 180,172 / 180
+p95 / maximum latency (ms),94.74 / 199.64,87.78 / 174.81
+Pitch F1 / IDF1 at 2 s,87.133 / 48.572,86.913 / 48.278
+Full GS-HOTA at 2 s,9.4918,9.5116

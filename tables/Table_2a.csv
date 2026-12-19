@@ -1,0 +1,7 @@
+Configuration,Causal¹,HOTA,IDF1,HOTA 2 s,IDF1 2 s,Hz
+YOLO11s + ByteTrack,Yes,48.31,54.50,48.31,54.50,24.98
+YOLO11s + BoT-SORT,Yes,51.39,58.12,14.62,21.55,17.91
+YOLO11m run,Yes,24.45,26.12,6.76,9.70,15.82
+Darkmyter + ByteTrack,Yes,49.11,53.79,49.11,53.79,25.00
+Eagle boxes,Unverified,62.53,74.70,3.71,5.77,8.62
+"TrackLab, offline",No,—,—,—,—,1.01

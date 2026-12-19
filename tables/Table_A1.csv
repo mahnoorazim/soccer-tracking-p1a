@@ -1,0 +1,10 @@
+Stage,Settings and decisions
+Cut detection,"192 × 108 image. At least six frames between cuts. Mean pixel change above 48, or above 22 with histogram distance above 0.24."
+Field gate,"At least 30% turf overall and 33% in the lower region. Require three successive candidate frames. Reset on return after a cut, a matched graphic or a gap of eight or more frames."
+Replay graphic,Resize to 96 × 54. Compare a normalised central 82 × 48 edge crop against the template at a score of about 0.583. Use a one-second cooldown and a 60 s timeout. Disable the graphic for short labelled clips.
+Scheduling,Skip detection at 120 ms of queue delay except on reset frames or after a skip. Allow only one outstanding keypoint request.
+Optical flow,640 × 360 greyscale image. Up to 360 corners. Pyramidal Lucas–Kanade tracking with a 19 × 19 window. Require at least 12 points with round-trip error below 1.2 pixels.
+Map acceptance,RANSAC threshold 1.8 pixels. At least ten inliers and 35% inlier share. Minimum span 130 × 55 pixels. Reject a corner displacement above 80 pixels or map age above 50 frames.
+Shirt features,Sample the central 56% of box width from 18% to 48% of box height. Suppress green pixels when enough samples remain. Use median Lab with lightness weight 0.70.
+Team history,"Two colour clusters, seed 73. Require at least two samples per cluster. Decay by 0.80 per frame. Reset evidence after a gap exceeding 12 frames."
+Slot assignment,Shift the template only with at least five provisional matches. The initial change penalty is 4 m and decays across 12 frames. Use the raw ID for history.
